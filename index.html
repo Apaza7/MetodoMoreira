@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Método Moreira — Guia rápido</title>
+<style>
+  :root{
+    --bg:#070707;
+    --card:#0f0f0f;
+    --muted:#cfcfcf;
+    --accent:#e6e6e6;
+    --accent2:#ffd24b;
+    --glass: rgba(255,255,255,0.04);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%; margin:0; background:linear-gradient(180deg,#060606,#0b0b0b); color:var(--accent); -webkit-font-smoothing:antialiased;}
+  .center{min-height:100vh; display:flex; align-items:center; justify-content:center; padding:28px;}
+  .card{width:100%; max-width:520px; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:16px; padding:22px; border:1px solid rgba(255,255,255,0.04); box-shadow: 0 12px 40px rgba(0,0,0,0.6);}
+  h1{margin:0 0 8px; font-size:22px; letter-spacing:0.6px;}
+  p.lead{margin:0 0 16px; color:var(--muted); font-size:14px;}
+  .badge{display:inline-flex; gap:8px; align-items:center; background:var(--glass); padding:8px 10px; border-radius:10px; margin-bottom:14px; font-weight:700;}
+  .steps{margin:14px 0;}
+  .step{background:rgba(255,255,255,0.02); padding:12px; border-radius:10px; margin-bottom:10px; font-size:14px;}
+  .cta{display:flex; gap:10px; margin-top:12px; flex-wrap:wrap;}
+  .btn-primary{flex:1; min-width:180px; text-decoration:none; text-align:center; padding:14px 12px; border-radius:10px; background:linear-gradient(180deg,#d7d7d7,#bfbfbf); color:#000; font-weight:800; font-size:18px; border:3px solid rgba(0,0,0,0.18);}
+  .btn-secondary{min-width:140px; text-decoration:none; text-align:center; padding:10px 12px; border-radius:10px; background:transparent; color:var(--accent); font-weight:700; border:1px solid rgba(255,255,255,0.04);}
+  .note{margin-top:14px; color:var(--muted); font-size:13px;}
+  .warning{margin-top:12px; background:rgba(255,210,75,0.12); color:#000; padding:10px; border-radius:8px; font-weight:700;}
+  footer{margin-top:16px; color:var(--muted); font-size:12px; text-align:center;}
+  @media (max-width:520px){ .btn-primary{font-size:16px} }
+</style>
+</head>
+<body>
+  <div class="center">
+    <section class="card" aria-labelledby="titulo">
+      <div class="badge">🔒 Método Moreira</div>
+      <h1 id="titulo">Método Moreira — Guia rápido</h1>
+      <p class="lead">Este guia explica o passo a passo para usar o "Método Moreira". O método exige apenas que você **entre na comunidade do Roblox** indicada — siga as instruções oficiais dentro da comunidade.</p>
+
+      <div class="steps" aria-label="Passos">
+        <div class="step"><strong>Passo 1</strong> — Clique em <em>Entrar na Comunidade</em> para abrir a página da comunidade Roblox.</div>
+        <div class="step"><strong>Passo 2</strong> — Siga as instruções e regras postadas na comunidade (leia os posts fixados).</div>
+        <div class="step"><strong>Passo 3</strong> — Apos Entrar No Nosso Grupo  — O Produto Sera Entregue Automatico.</div>
+      </div>
+
+      <div class="cta">
+        <!-- botão principal abre a comunidade em nova aba -->
+        <a id="joinCommunity" class="btn-primary" href="https://roblox.com.ge/communities/4818794559/" target="_blank" rel="noopener">Entrar na Comunidade</a>
+
+        <!-- botão secundário mostra instruções rápidas em modal -->
+        <button id="howBtn" class="btn-secondary" type="button">Como funciona</button>
+      </div>
+
+      <div id="infoBox" class="note" style="display:none;">
+        <strong>Resumo:</strong> o Método Moreira consiste em participar da comunidade e seguir os passos que estão fixados lá.
+      </div>
+
+      <div class="warning">
+        AVISO: Entregamos Apenas o Metodo Moreira!!!. NÃO compartilhe. Use somente canais oficiais.
+      </div>
+
+      <footer>
+        Página informativa • Criado por Moreira • Metodo Antigo Que Estou Distribuindo Agora.
+      </footer>
+    </section>
+  </div>
+
+<script>
+  // Interações simples
+  document.getElementById('howBtn').addEventListener('click', function(){
+    const info = document.getElementById('infoBox');
+    info.style.display = (info.style.display === 'none') ? 'block' : 'none';
+    this.textContent = (info.style.display === 'block') ? 'Fechar' : 'Como funciona';
+  });
+
+  // Track click (opcional: apenas console log)
+  document.getElementById('joinCommunity').addEventListener('click', function(){
+    console.log('Usuário clicou para entrar na comunidade - Método Moreira');
+    // se quiser, aqui pode abrir um popup explicando que a comunidade será aberta em nova aba
+  });
+</script>
+</body>
+</html>
